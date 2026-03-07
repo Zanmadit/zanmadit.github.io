@@ -20,8 +20,7 @@
 
 title: Zhanmadi blog
 email: 
-description: >- # this means to ignore newlines until "baseurl:"
-  Alone With Myself.
+description: Alone With Myself.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://zanmadit.github.io/" # the base hostname & protocol for your site, e.g. http://example.com
 # twitter_username: jekyllrb
